@@ -1,8 +1,10 @@
 # reminds-mcp
 
+[![reminds-mcp MCP server](https://glama.ai/mcp/servers/reminds-ai/reminds-mcp/badges/score.svg)](https://glama.ai/mcp/servers/reminds-ai/reminds-mcp)
+
 Official Model Context Protocol (MCP) server for [reminds](https://reminds-app.com) — an AI card note app built around Record, Link, Review, and Use.
 
-Connect AI coding and writing assistants such as Cursor, Claude Desktop, Claude Code, and Windsurf to your personal reminds notes with semantic search, structured Markdown retrieval, and safe fleeting thought capture.
+Connect AI coding and writing assistants such as Claude Code, Codex, Claude Desktop, and Antigravity to your personal reminds notes with semantic search, structured Markdown retrieval, and safe fleeting thought capture.
 
 - Integration guide: [reminds MCP & Skill Documentation](https://reminds-app.com/features/mcp) ([繁體中文](https://reminds-app.com/zh-tw/features/mcp))
 - Official Agent Skills: [reminds-ai/reminds-skills](https://github.com/reminds-ai/reminds-skills)
@@ -28,7 +30,7 @@ Connect AI coding and writing assistants such as Cursor, Claude Desktop, Claude 
 
 ### 1. Local Stdio (`npx`)
 
-Recommended for Cursor, Windsurf, and Claude Code with Node.js installed:
+Recommended for Claude Code, Codex, and Antigravity with Node.js installed:
 
 ```json
 {
@@ -78,6 +80,10 @@ npm run lint
 npm test
 npm run build
 ```
+
+## Glama Listing
+
+View `reminds-mcp` on the [Glama MCP Server Directory](https://glama.ai/mcp/servers/reminds-ai/reminds-mcp) to browse the server's tools, check its quality score, or test it online with [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Related Resources
 
