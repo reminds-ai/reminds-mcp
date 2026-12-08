@@ -22,15 +22,28 @@
     "postbuild": "echo '#!/usr/bin/env node' | cat - dist/server.js > temp && mv temp dist/server.js && chmod +x dist/server.js"
   },
   "keywords": [
-    "fastmcp",
     "mcp",
-    "reminds"
+    "model-context-protocol",
+    "fastmcp",
+    "reminds",
+    "zettelkasten",
+    "card-notes",
+    "semantic-search",
+    "cursor",
+    "claude"
   ],
   "author": "jason@reminds.ai",
-  "homepage": "https://reminds-app.com",
+  "homepage": "https://reminds-app.com/features/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/reminds-ai/reminds-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/reminds-ai/reminds-mcp/issues"
+  },
   "license": "MIT",
   "type": "module",
-  "description": "A MCP server for reminds",
+  "description": "Official MCP server for reminds — semantic search, note retrieval, and fleeting capture for AI assistants",
   "dependencies": {
     "@modelcontextprotocol/sdk": "~1.11.5",
     "axios": "^1.9.0",
