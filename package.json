@@ -29,8 +29,9 @@
     "zettelkasten",
     "card-notes",
     "semantic-search",
-    "cursor",
-    "claude"
+    "claude",
+    "claude-code",
+    "codex"
   ],
   "author": "jason@reminds.ai",
   "homepage": "https://reminds-app.com/features/mcp",
