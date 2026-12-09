@@ -18,7 +18,7 @@ const server = new FastMCP({
     '(3) To inspect a specific fleeting note by its numeric ID, call get_fleeting. ' +
     'This server never modifies or deletes permanent notes.',
   name: 'reminds-mcp',
-  version: '1.2.2',
+  version: '1.2.3',
 });
 
 server.addTool({
