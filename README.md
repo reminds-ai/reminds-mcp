@@ -6,7 +6,8 @@ Official Model Context Protocol (MCP) server for [reminds](https://reminds-app.c
 
 Connect AI coding and writing assistants such as Claude Code, Codex, Claude Desktop, and Antigravity to your personal reminds notes with semantic search, structured Markdown retrieval, and safe fleeting thought capture.
 
-- Integration guide: [reminds MCP & Skill Documentation](https://reminds-app.com/features/mcp) ([繁體中文](https://reminds-app.com/zh-tw/features/mcp))
+- Integration guide: [reminds MCP & Skill Documentation (EN)](https://reminds-app.com/en/features/mcp) ([简体中文](https://reminds-app.com/features/mcp) · [繁體中文](https://reminds-app.com/zh-tw/features/mcp))
+- Free config builder: [MCP Client Config Generator](https://reminds-app.com/en/tools/mcp-config)
 - Official Agent Skills: [reminds-ai/reminds-skills](https://github.com/reminds-ai/reminds-skills)
 
 ## Tools
@@ -87,8 +88,9 @@ View `reminds-mcp` on the [Glama MCP Server Directory](https://glama.ai/mcp/serv
 
 ## Related Resources
 
-- [reminds Homepage](https://reminds-app.com)
-- [MCP & Agent Skill Integration Guide](https://reminds-app.com/features/mcp)
+- [reminds Homepage](https://reminds-app.com) ([English](https://reminds-app.com/en))
+- [MCP & Agent Skill Integration Guide](https://reminds-app.com/en/features/mcp)
+- [Free MCP Client Config Generator](https://reminds-app.com/en/tools/mcp-config)
 - [MindPilot Thinking Canvas & AI Agent](https://reminds-app.com/mindpilot)
 - [reminds-ai/reminds-skills](https://github.com/reminds-ai/reminds-skills)
 
